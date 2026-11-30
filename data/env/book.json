@@ -1,6 +1,6 @@
 {
- "version": 53,
- "at": 1795913128640,
+ "version": 54,
+ "at": 1796002193819,
  "decks": {
   "titan_control_cage~lo": {
    "v": 57,
@@ -411,11 +411,11 @@
    ]
   },
   "raid_tempo_decoy~lo": {
-   "v": 65,
+   "v": 87,
    "cards": [
     "x_seer",
     "x_seer",
-    "e_page",
+    "e_tuner",
     "e_page",
     "warden",
     "warden",
@@ -433,34 +433,7 @@
     "e_slash",
     "e_shot",
     "rewind"
-   ],
-   "trial": {
-    "v": 87,
-    "cards": [
-     "x_seer",
-     "x_seer",
-     "e_tuner",
-     "e_page",
-     "warden",
-     "warden",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "x_decoy",
-     "x_decoy",
-     "insight",
-     "insight",
-     "bolt",
-     "bolt",
-     "e_slash",
-     "e_shot",
-     "rewind"
-    ],
-    "share": 0.5,
-    "since": 1794785507523
-   }
+   ]
   },
   "raid_tempo_raider_guard": {
    "v": 27,
@@ -820,7 +793,34 @@
     "rewind",
     "insight",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 107,
+    "cards": [
+     "warden",
+     "warden",
+     "pendulum",
+     "pendulum",
+     "scribe",
+     "scribe",
+     "heavy",
+     "heavy",
+     "e_atra",
+     "dragon",
+     "collapse",
+     "e_storm",
+     "arrow",
+     "arrow",
+     "e_shot",
+     "e_shot",
+     "x_oblivion",
+     "rewind",
+     "insight",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1796002709272
+   }
   },
   "verna_loop_guard": {
    "v": 36,
