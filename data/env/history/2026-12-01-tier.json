@@ -1,0 +1,564 @@
+{
+ "v": 1,
+ "date": "2026-12-01",
+ "days": [
+  "20261125",
+  "20261201"
+ ],
+ "prevDate": "2026-11-30",
+ "rows": [
+  {
+   "type": "ヴェルナ ループ",
+   "tier": null,
+   "all": [
+    4,
+    3,
+    1.42
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    4,
+    3,
+    1.42
+   ],
+   "players": 0,
+   "perf": 4.6,
+   "builds": {
+    "verna_loop_guard": [
+     2,
+     1,
+     0.69
+    ],
+    "verna_loop_titan": [
+     2,
+     2,
+     0.74
+    ]
+   },
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "秒針 アグロ",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "影法師 アグロ",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "予約 バーン",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "破約 コントロール",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "一掃 コントロール",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "槍兵 ビート",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "予約狩り ビート",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "巨像 コントロール",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "充填 ビート",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "共鳴 コンボ",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "急襲 テンポ",
+   "tier": null,
+   "all": [
+    11,
+    3.5,
+    3.71
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    11,
+    3.5,
+    3.71
+   ],
+   "players": 0,
+   "perf": -0.5,
+   "builds": {
+    "raid_tempo_haste": [
+     6,
+     1,
+     1.88
+    ],
+    "raid_tempo_guard": [
+     3,
+     2.5,
+     1.04
+    ],
+    "raid_tempo_raider_guard": [
+     2,
+     0,
+     0.8
+    ]
+   },
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "急襲 アグロ",
+   "tier": null,
+   "all": [
+    1,
+    0,
+    0.33
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    1,
+    0,
+    0.33
+   ],
+   "players": 0,
+   "perf": -1.1,
+   "builds": {
+    "raid_aggro_break": [
+     1,
+     0,
+     0.33
+    ]
+   },
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "牢獄 コントロール",
+   "tier": null,
+   "all": [
+    1,
+    0,
+    0.43
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    1,
+    0,
+    0.43
+   ],
+   "players": 0,
+   "perf": -1.4,
+   "builds": {
+    "prison_control_mirea": [
+     1,
+     0,
+     0.43
+    ]
+   },
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "籠城 バーン",
+   "tier": null,
+   "all": [
+    4,
+    1,
+    1.6
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    4,
+    1,
+    1.6
+   ],
+   "players": 0,
+   "perf": -1.8,
+   "builds": {
+    "siege_burn_pray": [
+     2,
+     0,
+     0.87
+    ],
+    "siege_burn_mirea": [
+     2,
+     1,
+     0.73
+    ]
+   },
+   "use": 0,
+   "was": null
+  }
+ ],
+ "bands": {},
+ "cards": {
+  "x_decoy": [
+   0,
+   69
+  ],
+  "bolt": [
+   100,
+   69
+  ],
+  "e_pray": [
+   73.9,
+   69
+  ],
+  "rewind": [
+   0,
+   69
+  ],
+  "warden": [
+   66.7,
+   69
+  ],
+  "collapse": [
+   79.7,
+   69
+  ],
+  "x_oblivion": [
+   0,
+   69
+  ],
+  "e_guard": [
+   88.4,
+   69
+  ],
+  "e_break": [
+   0,
+   69
+  ],
+  "e_storm": [
+   66.7,
+   69
+  ],
+  "e_bellkeeper": [
+   0,
+   69
+  ],
+  "e_shot": [
+   0,
+   69
+  ],
+  "e_reverse": [
+   84.1,
+   69
+  ],
+  "stop": [
+   97.1,
+   69
+  ],
+  "ghost": [
+   100,
+   69
+  ],
+  "x_mirea": [
+   88.4,
+   69
+  ],
+  "e_verna": [
+   66.7,
+   69
+  ],
+  "x_usurper": [
+   95.7,
+   69
+  ],
+  "breaker": [
+   97.1,
+   69
+  ],
+  "e_eternal": [
+   87,
+   69
+  ],
+  "e_atra": [
+   66.7,
+   69
+  ],
+  "scout": [
+   4.3,
+   69
+  ],
+  "pendulum": [
+   4.3,
+   69
+  ],
+  "oracle": [
+   1.4,
+   69
+  ],
+  "delayer": [
+   4.3,
+   69
+  ],
+  "gear": [
+   4.3,
+   69
+  ],
+  "heavy": [
+   1.4,
+   69
+  ],
+  "arrow": [
+   33.3,
+   69
+  ],
+  "cage": [
+   1.4,
+   69
+  ],
+  "archer": [
+   2.9,
+   69
+  ],
+  "lancer": [
+   31.9,
+   69
+  ],
+  "sentinel": [
+   2.9,
+   69
+  ],
+  "haste": [
+   31.9,
+   69
+  ],
+  "e_draw": [
+   29,
+   69
+  ],
+  "e_tuner": [
+   29,
+   69
+  ]
+ }
+}

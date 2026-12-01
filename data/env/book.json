@@ -1,6 +1,6 @@
 {
- "version": 54,
- "at": 1796002193819,
+ "version": 55,
+ "at": 1796115634953,
  "decks": {
   "titan_control_cage~lo": {
    "v": 57,
@@ -768,7 +768,34 @@
     "stop",
     "e_draw",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 108,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "warden",
+     "warden",
+     "e_guard",
+     "e_guard",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "e_shot",
+     "e_shot",
+     "arrow",
+     "arrow",
+     "e_pray",
+     "e_pray",
+     "x_seer",
+     "rewind",
+     "stop",
+     "e_draw",
+     "e_draw"
+    ],
+    "share": 0.5,
+    "since": 1796115731276
+   }
   },
   "sweep_control_dragon~lo": {
    "v": 75,
@@ -1256,7 +1283,7 @@
    }
   },
   "resv_burn_decoy~lo": {
-   "v": 50,
+   "v": 88,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -1274,38 +1301,11 @@
     "stop",
     "e_slash",
     "arrow",
-    "insight",
+    "e_draw",
     "insight",
     "e_pray",
     "e_pray"
-   ],
-   "trial": {
-    "v": 88,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_guard",
-     "e_guard",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "x_decoy",
-     "x_decoy",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "e_slash",
-     "arrow",
-     "e_draw",
-     "insight",
-     "e_pray",
-     "e_pray"
-    ],
-    "share": 0.5,
-    "since": 1794883504004
-   }
+   ]
   },
   "shadow_aggro_mage~lo": {
    "v": 52,
