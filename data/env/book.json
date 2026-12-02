@@ -1,6 +1,6 @@
 {
- "version": 55,
- "at": 1796115634953,
+ "version": 56,
+ "at": 1796226158105,
  "decks": {
   "titan_control_cage~lo": {
    "v": 57,
@@ -590,7 +590,7 @@
    }
   },
   "second_aggro_pendulum~lo": {
-   "v": 51,
+   "v": 89,
    "cards": [
     "scout",
     "scout",
@@ -611,35 +611,8 @@
     "bolt",
     "bolt",
     "e_shot",
-    "arrow"
-   ],
-   "trial": {
-    "v": 89,
-    "cards": [
-     "scout",
-     "scout",
-     "archer",
-     "archer",
-     "e_page",
-     "e_page",
-     "pendulum",
-     "pendulum",
-     "ghost",
-     "ghost",
-     "gear",
-     "gear",
-     "lancer",
-     "lancer",
-     "haste",
-     "haste",
-     "bolt",
-     "bolt",
-     "e_shot",
-     "x_gust"
-    ],
-    "share": 0.5,
-    "since": 1794966353920
-   }
+    "x_gust"
+   ]
   },
   "second_aggro_sprite~lo": {
    "v": 72,
@@ -922,7 +895,34 @@
     "bolt",
     "e_eternal",
     "e_verna"
-   ]
+   ],
+   "trial": {
+    "v": 109,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "e_tuner",
+     "e_tuner",
+     "e_mage",
+     "e_mage",
+     "e_peek",
+     "e_peek",
+     "e_draw",
+     "e_draw",
+     "e_pray",
+     "e_pray",
+     "stop",
+     "e_reverse",
+     "x_oblivion",
+     "insight",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "e_verna"
+    ],
+    "share": 0.5,
+    "since": 1796226582731
+   }
   },
   "break_control_oblivion~lo": {
    "v": 39,
@@ -1308,7 +1308,7 @@
    ]
   },
   "shadow_aggro_mage~lo": {
-   "v": 52,
+   "v": 90,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -1316,7 +1316,7 @@
     "scout",
     "e_page",
     "e_page",
-    "ghost",
+    "stop",
     "ghost",
     "e_twin",
     "e_twin",
@@ -1330,34 +1330,7 @@
     "e_reverse",
     "e_eternal",
     "bolt"
-   ],
-   "trial": {
-    "v": 90,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "archer",
-     "scout",
-     "e_page",
-     "e_page",
-     "stop",
-     "ghost",
-     "e_twin",
-     "e_twin",
-     "e_march",
-     "e_march",
-     "e_mage",
-     "e_mage",
-     "haste",
-     "haste",
-     "e_reverse",
-     "e_reverse",
-     "e_eternal",
-     "bolt"
-    ],
-    "share": 0.5,
-    "since": 1794966441061
-   }
+   ]
   },
   "siege_burn_mirea": {
    "v": 53,
