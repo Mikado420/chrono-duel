@@ -1,6 +1,6 @@
 {
- "version": 56,
- "at": 1796226158105,
+ "version": 57,
+ "at": 1796328877062,
  "decks": {
   "titan_control_cage~lo": {
    "v": 57,
@@ -157,7 +157,7 @@
    ]
   },
   "sweep_control_gust~lo": {
-   "v": 56,
+   "v": 92,
    "cards": [
     "warden",
     "warden",
@@ -175,38 +175,11 @@
     "arrow",
     "arrow",
     "e_shot",
-    "rewind",
+    "scribe",
     "rewind",
     "e_draw",
     "insight"
-   ],
-   "trial": {
-    "v": 92,
-    "cards": [
-     "warden",
-     "warden",
-     "x_sentry",
-     "x_sentry",
-     "e_guard",
-     "e_guard",
-     "heavy",
-     "heavy",
-     "e_atra",
-     "x_gust",
-     "x_gust",
-     "collapse",
-     "e_storm",
-     "arrow",
-     "arrow",
-     "e_shot",
-     "scribe",
-     "rewind",
-     "e_draw",
-     "insight"
-    ],
-    "share": 0.5,
-    "since": 1795051897716
-   }
+   ]
   },
   "titan_control_dragon~lo": {
    "v": 58,
@@ -283,7 +256,34 @@
     "x_mirea",
     "insight",
     "titan"
-   ]
+   ],
+   "trial": {
+    "v": 111,
+    "cards": [
+     "warden",
+     "warden",
+     "e_blade",
+     "e_blade",
+     "x_seer",
+     "x_seer",
+     "e_guard",
+     "e_guard",
+     "e_colossus",
+     "e_colossus",
+     "x_gust",
+     "e_slash",
+     "e_reverse",
+     "e_reverse",
+     "stop",
+     "rewind",
+     "rewind",
+     "x_mirea",
+     "insight",
+     "titan"
+    ],
+    "share": 0.5,
+    "since": 1796329523722
+   }
   },
   "hunt_beat_oracle~lo": {
    "v": 80,
@@ -308,7 +308,34 @@
     "bolt",
     "e_peek",
     "e_peek"
-   ]
+   ],
+   "trial": {
+    "v": 112,
+    "cards": [
+     "x_seer",
+     "x_seer",
+     "x_sentry",
+     "x_sentry",
+     "scout",
+     "pendulum",
+     "oracle",
+     "gear",
+     "gear",
+     "lancer",
+     "lancer",
+     "breaker",
+     "collapse",
+     "heavy",
+     "arrow",
+     "arrow",
+     "bolt",
+     "bolt",
+     "e_peek",
+     "e_peek"
+    ],
+    "share": 0.5,
+    "since": 1796329694429
+   }
   },
   "lancer_beat_ram~lo": {
    "v": 81,
@@ -333,7 +360,34 @@
     "bolt",
     "insight",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 113,
+    "cards": [
+     "archer",
+     "archer",
+     "x_seer",
+     "x_seer",
+     "x_ram",
+     "x_ram",
+     "e_twin",
+     "gear",
+     "lancer",
+     "lancer",
+     "e_raider",
+     "e_raider",
+     "heavy",
+     "heavy",
+     "e_shot",
+     "arrow",
+     "bolt",
+     "bolt",
+     "insight",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1796329943067
+   }
   },
   "raid_aggro_arrow~lo": {
    "v": 84,
@@ -997,7 +1051,34 @@
     "rewind",
     "insight",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 110,
+    "cards": [
+     "warden",
+     "warden",
+     "e_blade",
+     "e_blade",
+     "pendulum",
+     "pendulum",
+     "e_guard",
+     "e_guard",
+     "e_colossus",
+     "e_colossus",
+     "heavy",
+     "titan",
+     "e_slash",
+     "e_slash",
+     "e_pray",
+     "e_pray",
+     "collapse",
+     "rewind",
+     "insight",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1796329198252
+   }
   },
   "lancer_beat_scribe~lo": {
    "v": 82,
@@ -1385,7 +1466,7 @@
    }
   },
   "siege_burn_pray": {
-   "v": 54,
+   "v": 91,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -1398,7 +1479,7 @@
     "e_eternal",
     "e_bellkeeper",
     "e_shot",
-    "arrow",
+    "e_slash",
     "arrow",
     "e_pray",
     "e_pray",
@@ -1407,34 +1488,7 @@
     "stop",
     "insight",
     "insight"
-   ],
-   "trial": {
-    "v": 91,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_guard",
-     "e_guard",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "e_bellkeeper",
-     "e_shot",
-     "e_slash",
-     "arrow",
-     "e_pray",
-     "e_pray",
-     "rewind",
-     "rewind",
-     "stop",
-     "insight",
-     "insight"
-    ],
-    "share": 0.5,
-    "since": 1795051541760
-   }
+   ]
   },
   "siege_burn_sentry~lo": {
    "v": 55,
