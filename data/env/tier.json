@@ -1,19 +1,19 @@
 {
  "v": 1,
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "days": [
-  "20261129",
-  "20261205"
+  "20261130",
+  "20261206"
  ],
- "prevDate": "2026-12-04",
+ "prevDate": "2026-12-05",
  "rows": [
   {
    "type": "籠城 バーン",
    "tier": null,
    "all": [
-    2,
     1,
-    0.71
+    1,
+    0.47
    ],
    "human": [
     0,
@@ -21,92 +21,17 @@
     0
    ],
    "ai": [
-    2,
     1,
-    0.71
+    1,
+    0.47
    ],
    "players": 0,
-   "perf": 0.9,
+   "perf": 1.7,
    "builds": {
     "siege_burn_mirea": [
      1,
      1,
-     0.3
-    ],
-    "siege_burn_pray": [
-     1,
-     0,
-     0.42
-    ]
-   },
-   "use": 0,
-   "was": null
-  },
-  {
-   "type": "ヴェルナ ループ",
-   "tier": null,
-   "all": [
-    2,
-    1,
-    0.73
-   ],
-   "human": [
-    0,
-    0,
-    0
-   ],
-   "ai": [
-    2,
-    1,
-    0.73
-   ],
-   "players": 0,
-   "perf": 0.8,
-   "builds": {
-    "verna_loop_guard": [
-     1,
-     0,
-     0.36
-    ],
-    "verna_loop_titan": [
-     1,
-     1,
-     0.37
-    ]
-   },
-   "use": 0,
-   "was": null
-  },
-  {
-   "type": "急襲 テンポ",
-   "tier": null,
-   "all": [
-    4,
-    1.5,
-    1.26
-   ],
-   "human": [
-    0,
-    0,
-    0
-   ],
-   "ai": [
-    4,
-    1.5,
-    1.26
-   ],
-   "players": 0,
-   "perf": 0.7,
-   "builds": {
-    "raid_tempo_haste": [
-     3,
-     1,
-     0.91
-    ],
-    "raid_tempo_guard": [
-     1,
-     0.5,
-     0.35
+     0.47
     ]
    },
    "use": 0,
@@ -138,6 +63,54 @@
   },
   {
    "type": "影法師 アグロ",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "急襲 テンポ",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
+   "type": "牢獄 コントロール",
    "tier": null,
    "all": [
     0,
@@ -329,6 +302,30 @@
    "was": null
   },
   {
+   "type": "ヴェルナ ループ",
+   "tier": null,
+   "all": [
+    0,
+    0,
+    0
+   ],
+   "human": [
+    0,
+    0,
+    0
+   ],
+   "ai": [
+    0,
+    0,
+    0
+   ],
+   "players": 0,
+   "perf": 0,
+   "builds": {},
+   "use": 0,
+   "was": null
+  },
+  {
    "type": "共鳴 コンボ",
    "tier": null,
    "all": [
@@ -358,7 +355,7 @@
    "all": [
     1,
     0,
-    0.35
+    0.53
    ],
    "human": [
     0,
@@ -368,45 +365,15 @@
    "ai": [
     1,
     0,
-    0.35
+    0.53
    ],
    "players": 0,
-   "perf": -1.1,
+   "perf": -1.7,
    "builds": {
     "raid_aggro_break": [
      1,
      0,
-     0.35
-    ]
-   },
-   "use": 0,
-   "was": null
-  },
-  {
-   "type": "牢獄 コントロール",
-   "tier": null,
-   "all": [
-    1,
-    0,
-    0.45
-   ],
-   "human": [
-    0,
-    0,
-    0
-   ],
-   "ai": [
-    1,
-    0,
-    0.45
-   ],
-   "players": 0,
-   "perf": -1.5,
-   "builds": {
-    "prison_control_mirea": [
-     1,
-     0,
-     0.45
+     0.53
     ]
    },
    "use": 0,

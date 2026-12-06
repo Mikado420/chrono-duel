@@ -1,6 +1,6 @@
 {
- "version": 58,
- "at": 1796435849407,
+ "version": 59,
+ "at": 1796519094198,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -358,7 +358,34 @@
     "bolt",
     "bolt",
     "arrow"
-   ]
+   ],
+   "trial": {
+    "v": 116,
+    "cards": [
+     "e_tuner",
+     "scout",
+     "e_sprite",
+     "scout",
+     "archer",
+     "archer",
+     "e_blade",
+     "e_blade",
+     "gear",
+     "gear",
+     "e_raider",
+     "e_raider",
+     "e_reverse",
+     "e_reverse",
+     "stop",
+     "haste",
+     "haste",
+     "bolt",
+     "bolt",
+     "arrow"
+    ],
+    "share": 0.5,
+    "since": 1796519440157
+   }
   },
   "raid_aggro_ram~lo": {
    "v": 86,
@@ -1079,11 +1106,11 @@
    }
   },
   "lancer_beat_sentinel~lo": {
-   "v": 43,
+   "v": 96,
    "cards": [
     "archer",
     "archer",
-    "x_seer",
+    "pendulum",
     "x_seer",
     "gear",
     "gear",
@@ -1101,34 +1128,7 @@
     "insight",
     "e_draw",
     "dragon"
-   ],
-   "trial": {
-    "v": 96,
-    "cards": [
-     "archer",
-     "archer",
-     "pendulum",
-     "x_seer",
-     "gear",
-     "gear",
-     "sentinel",
-     "sentinel",
-     "lancer",
-     "lancer",
-     "heavy",
-     "heavy",
-     "e_bellkeeper",
-     "arrow",
-     "bolt",
-     "bolt",
-     "insight",
-     "insight",
-     "e_draw",
-     "dragon"
-    ],
-    "share": 0.5,
-    "since": 1795306194542
-   }
+   ]
   },
   "prison_control_sentry~lo": {
    "v": 44,
@@ -1257,7 +1257,34 @@
     "haste",
     "bolt",
     "bolt"
-   ]
+   ],
+   "trial": {
+    "v": 117,
+    "cards": [
+     "ghost",
+     "scout",
+     "e_sprite",
+     "e_page",
+     "archer",
+     "archer",
+     "e_blade",
+     "e_blade",
+     "e_raider",
+     "e_raider",
+     "e_reverse",
+     "e_reverse",
+     "e_break",
+     "e_break",
+     "e_peek",
+     "e_peek",
+     "haste",
+     "haste",
+     "bolt",
+     "bolt"
+    ],
+    "share": 0.5,
+    "since": 1796519599628
+   }
   },
   "raid_tempo_haste": {
    "v": 48,
