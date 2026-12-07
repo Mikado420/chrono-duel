@@ -1,6 +1,6 @@
 {
- "version": 59,
- "at": 1796519094198,
+ "version": 60,
+ "at": 1796606528979,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -53,7 +53,7 @@
    ]
   },
   "prison_control_delayer~lo": {
-   "v": 66,
+   "v": 97,
    "cards": [
     "warden",
     "warden",
@@ -72,37 +72,10 @@
     "arrow",
     "rewind",
     "rewind",
-    "e_peek",
+    "oracle",
     "e_peek",
     "collapse"
-   ],
-   "trial": {
-    "v": 97,
-    "cards": [
-     "warden",
-     "warden",
-     "e_guard",
-     "e_guard",
-     "delayer",
-     "delayer",
-     "sentinel",
-     "x_gust",
-     "cage",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "bolt",
-     "bolt",
-     "arrow",
-     "rewind",
-     "rewind",
-     "oracle",
-     "e_peek",
-     "collapse"
-    ],
-    "share": 0.5,
-    "since": 1795393722253
-   }
+   ]
   },
   "prison_control_mirea": {
    "v": 63,
@@ -410,7 +383,34 @@
     "bolt",
     "e_slash",
     "arrow"
-   ]
+   ],
+   "trial": {
+    "v": 118,
+    "cards": [
+     "scout",
+     "scout",
+     "e_page",
+     "e_page",
+     "ghost",
+     "archer",
+     "x_ram",
+     "x_ram",
+     "gear",
+     "gear",
+     "e_raider",
+     "e_raider",
+     "e_reverse",
+     "e_reverse",
+     "e_march",
+     "haste",
+     "bolt",
+     "bolt",
+     "e_slash",
+     "arrow"
+    ],
+    "share": 0.5,
+    "since": 1796606663802
+   }
   },
   "raid_tempo_decoy": {
    "v": 67,
@@ -460,7 +460,34 @@
     "e_slash",
     "e_shot",
     "rewind"
-   ]
+   ],
+   "trial": {
+    "v": 119,
+    "cards": [
+     "x_seer",
+     "x_seer",
+     "e_tuner",
+     "e_page",
+     "warden",
+     "warden",
+     "e_raider",
+     "e_raider",
+     "e_reverse",
+     "e_reverse",
+     "stop",
+     "x_decoy",
+     "x_decoy",
+     "e_draw",
+     "insight",
+     "bolt",
+     "bolt",
+     "e_slash",
+     "e_shot",
+     "rewind"
+    ],
+    "share": 0.5,
+    "since": 1796607202475
+   }
   },
   "raid_tempo_raider_guard": {
    "v": 27,
@@ -1131,7 +1158,7 @@
    ]
   },
   "prison_control_sentry~lo": {
-   "v": 44,
+   "v": 98,
    "cards": [
     "warden",
     "warden",
@@ -1150,37 +1177,10 @@
     "bolt",
     "x_oblivion",
     "rewind",
-    "insight",
+    "scribe",
     "insight",
     "e_eternal"
-   ],
-   "trial": {
-    "v": 98,
-    "cards": [
-     "warden",
-     "warden",
-     "x_sentry",
-     "x_sentry",
-     "e_guard",
-     "e_guard",
-     "delayer",
-     "delayer",
-     "cage",
-     "cage",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "bolt",
-     "bolt",
-     "x_oblivion",
-     "rewind",
-     "scribe",
-     "insight",
-     "e_eternal"
-    ],
-    "share": 0.5,
-    "since": 1795394005713
-   }
+   ]
   },
   "raid_aggro_arrow": {
    "v": 83,
