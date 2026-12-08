@@ -1,6 +1,6 @@
 {
- "version": 60,
- "at": 1796606528979,
+ "version": 61,
+ "at": 1796711414803,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -537,7 +537,34 @@
     "e_storm",
     "e_eternal",
     "e_verna"
-   ]
+   ],
+   "trial": {
+    "v": 120,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "e_march",
+     "e_tuner",
+     "e_twin",
+     "e_twin",
+     "e_bellkeeper",
+     "e_bellkeeper",
+     "e_mage",
+     "breaker",
+     "e_peek",
+     "e_draw",
+     "e_draw",
+     "e_pray",
+     "e_pray",
+     "e_shot",
+     "e_shot",
+     "e_storm",
+     "e_eternal",
+     "e_verna"
+    ],
+    "share": 0.5,
+    "since": 1796712195259
+   }
   },
   "resv_burn_mage~lo": {
    "v": 70,
