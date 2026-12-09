@@ -1,6 +1,6 @@
 {
- "version": 61,
- "at": 1796711414803,
+ "version": 62,
+ "at": 1796789550430,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -1314,7 +1314,7 @@
    }
   },
   "raid_tempo_haste": {
-   "v": 48,
+   "v": 99,
    "cards": [
     "x_seer",
     "x_seer",
@@ -1328,7 +1328,7 @@
     "stop",
     "haste",
     "haste",
-    "insight",
+    "scribe",
     "insight",
     "rewind",
     "rewind",
@@ -1336,34 +1336,7 @@
     "bolt",
     "e_bellkeeper",
     "arrow"
-   ],
-   "trial": {
-    "v": 99,
-    "cards": [
-     "x_seer",
-     "x_seer",
-     "e_page",
-     "e_page",
-     "x_sentry",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "haste",
-     "haste",
-     "scribe",
-     "insight",
-     "rewind",
-     "rewind",
-     "bolt",
-     "bolt",
-     "e_bellkeeper",
-     "arrow"
-    ],
-    "share": 0.5,
-    "since": 1795576706396
-   }
+   ]
   },
   "reso_combo_reverse~lo": {
    "v": 49,
@@ -1440,7 +1413,34 @@
     "insight",
     "e_pray",
     "e_pray"
-   ]
+   ],
+   "trial": {
+    "v": 121,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "warden",
+     "warden",
+     "e_guard",
+     "e_guard",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "x_decoy",
+     "x_decoy",
+     "e_reverse",
+     "e_reverse",
+     "stop",
+     "e_slash",
+     "arrow",
+     "scribe",
+     "insight",
+     "e_pray",
+     "e_pray"
+    ],
+    "share": 0.5,
+    "since": 1796789727155
+   }
   },
   "shadow_aggro_mage~lo": {
    "v": 90,
@@ -1465,7 +1465,34 @@
     "e_reverse",
     "e_eternal",
     "bolt"
-   ]
+   ],
+   "trial": {
+    "v": 122,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "archer",
+     "scout",
+     "e_page",
+     "e_page",
+     "stop",
+     "ghost",
+     "e_twin",
+     "e_twin",
+     "scribe",
+     "e_march",
+     "e_mage",
+     "e_mage",
+     "haste",
+     "haste",
+     "e_reverse",
+     "e_reverse",
+     "e_eternal",
+     "bolt"
+    ],
+    "share": 0.5,
+    "since": 1796790054002
+   }
   },
   "siege_burn_mirea": {
    "v": 53,
