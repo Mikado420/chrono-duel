@@ -1,6 +1,6 @@
 {
- "version": 62,
- "at": 1796891278706,
+ "version": 63,
+ "at": 1796982493366,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -125,7 +125,34 @@
     "rewind",
     "e_draw",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 123,
+    "cards": [
+     "warden",
+     "warden",
+     "x_sentry",
+     "x_sentry",
+     "e_guard",
+     "e_guard",
+     "heavy",
+     "heavy",
+     "e_atra",
+     "x_gust",
+     "x_gust",
+     "collapse",
+     "e_storm",
+     "arrow",
+     "arrow",
+     "e_shot",
+     "delayer",
+     "rewind",
+     "e_draw",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1796983192835
+   }
   },
   "titan_control_dragon~lo": {
    "v": 95,
@@ -1339,12 +1366,12 @@
    ]
   },
   "reso_combo_reverse~lo": {
-   "v": 49,
+   "v": 101,
    "cards": [
     "e_sprite",
     "e_sprite",
     "x_ram",
-    "e_tuner",
+    "e_page",
     "e_bellkeeper",
     "e_bellkeeper",
     "e_mage",
@@ -1361,34 +1388,7 @@
     "bolt",
     "bolt",
     "e_eternal"
-   ],
-   "trial": {
-    "v": 101,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "x_ram",
-     "e_page",
-     "e_bellkeeper",
-     "e_bellkeeper",
-     "e_mage",
-     "warden",
-     "warden",
-     "e_reverse",
-     "e_reverse",
-     "e_draw",
-     "e_draw",
-     "e_pray",
-     "e_pray",
-     "e_shot",
-     "e_shot",
-     "bolt",
-     "bolt",
-     "e_eternal"
-    ],
-    "share": 0.5,
-    "since": 1795746933191
-   }
+   ]
   },
   "resv_burn_decoy~lo": {
    "v": 88,
@@ -1597,7 +1597,7 @@
    ]
   },
   "raid_tempo_guard": {
-   "v": 69,
+   "v": 100,
    "cards": [
     "warden",
     "warden",
@@ -1615,38 +1615,11 @@
     "insight",
     "rewind",
     "scribe",
-    "e_draw",
+    "x_seer",
     "collapse",
     "e_eternal",
     "x_mirea"
-   ],
-   "trial": {
-    "v": 100,
-    "cards": [
-     "warden",
-     "warden",
-     "e_sprite",
-     "e_sprite",
-     "e_guard",
-     "e_guard",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "bolt",
-     "bolt",
-     "arrow",
-     "arrow",
-     "insight",
-     "rewind",
-     "scribe",
-     "x_seer",
-     "collapse",
-     "e_eternal",
-     "x_mirea"
-    ],
-    "share": 0.5,
-    "since": 1795746184147
-   }
+   ]
   },
   "break_control_usurper~lo": {
    "v": 77,

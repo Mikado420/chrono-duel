@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-11",
+ "v": "0.23.1",
+ "games": {
+  "free-lv10": [
+   1,
+   0
+  ],
+  "rated": [
+   68,
+   50.5
+  ],
+  "free-lv5": [
+   2,
+   1
+  ],
+  "online": [
+   2,
+   1
+  ]
+ },
+ "impacts": [
+  {
+   "id": "bolt",
+   "used": 53,
+   "winUsed": 79.24528301886792,
+   "lift": 6.354051054384017,
+   "inDeck": 73
+  },
+  {
+   "id": "ghost",
+   "used": 44,
+   "winUsed": 68.18181818181819,
+   "lift": -4.428475935828879,
+   "inDeck": 72
+  },
+  {
+   "id": "x_usurper",
+   "used": 41,
+   "winUsed": 82.92682926829268,
+   "lift": 10.437589670014344,
+   "inDeck": 69
+  },
+  {
+   "id": "e_storm",
+   "used": 31,
+   "winUsed": 58.064516129032256,
+   "lift": -13.021821631878563,
+   "inDeck": 48
+  },
+  {
+   "id": "e_reverse",
+   "used": 31,
+   "winUsed": 75.80645161290323,
+   "lift": 2.324478178368116,
+   "inDeck": 59
+  },
+  {
+   "id": "stop",
+   "used": 30,
+   "winUsed": 75,
+   "lift": 2.35294117647058,
+   "inDeck": 70
+  },
+  {
+   "id": "breaker",
+   "used": 29,
+   "winUsed": 58.62068965517241,
+   "lift": -13.133874239350913,
+   "inDeck": 70
+  },
+  {
+   "id": "e_guard",
+   "used": 28,
+   "winUsed": 67.85714285714286,
+   "lift": -2.0220588235294126,
+   "inDeck": 65
+  },
+  {
+   "id": "e_pray",
+   "used": 23,
+   "winUsed": 58.69565217391305,
+   "lift": -12.34015345268543,
+   "inDeck": 53
+  },
+  {
+   "id": "warden",
+   "used": 23,
+   "winUsed": 71.73913043478261,
+   "lift": 1.7583120204603653,
+   "inDeck": 48
+  },
+  {
+   "id": "e_verna",
+   "used": 21,
+   "winUsed": 69.04761904761905,
+   "lift": -4.061624649859946,
+   "inDeck": 47
+  },
+  {
+   "id": "collapse",
+   "used": 20,
+   "winUsed": 62.5,
+   "lift": -8.125,
+   "inDeck": 59
+  },
+  {
+   "id": "x_mirea",
+   "used": 20,
+   "winUsed": 72.5,
+   "lift": -0.5514705882352988,
+   "inDeck": 64
+  },
+  {
+   "id": "lancer",
+   "used": 19,
+   "winUsed": 78.94736842105263,
+   "lift": 8.513931888544889,
+   "inDeck": 24
+  },
+  {
+   "id": "haste",
+   "used": 17,
+   "winUsed": 82.3529411764706,
+   "lift": 12.370242214532865,
+   "inDeck": 24
+  },
+  {
+   "id": "e_eternal",
+   "used": 15,
+   "winUsed": 76.66666666666667,
+   "lift": 2.40196078431372,
+   "inDeck": 61
+  },
+  {
+   "id": "e_atra",
+   "used": 15,
+   "winUsed": 56.666666666666664,
+   "lift": -15.980392156862754,
+   "inDeck": 47
+  },
+  {
+   "id": "arrow",
+   "used": 15,
+   "winUsed": 93.33333333333333,
+   "lift": 19.068627450980387,
+   "inDeck": 25
+  },
+  {
+   "id": "e_tuner",
+   "used": 15,
+   "winUsed": 73.33333333333333,
+   "lift": 3.9215686274509785,
+   "inDeck": 22
+  },
+  {
+   "id": "e_draw",
+   "used": 12,
+   "winUsed": 75,
+   "lift": 6.801470588235296,
+   "inDeck": 22
+  },
+  {
+   "id": "gear",
+   "used": 3,
+   "winUsed": 66.66666666666667,
+   "lift": -7.598039215686278,
+   "inDeck": 3
+  },
+  {
+   "id": "scout",
+   "used": 2,
+   "winUsed": 50,
+   "lift": -24.264705882352942,
+   "inDeck": 3
+  },
+  {
+   "id": "x_decoy",
+   "used": 1,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "rewind",
+   "used": 1,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "x_oblivion",
+   "used": 1,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "e_bellkeeper",
+   "used": 1,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "e_shot",
+   "used": 1,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "archer",
+   "used": 1,
+   "winUsed": 100,
+   "lift": 25.735294117647058,
+   "inDeck": 2
+  },
+  {
+   "id": "e_break",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "pendulum",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 3
+  },
+  {
+   "id": "oracle",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "delayer",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 3
+  },
+  {
+   "id": "heavy",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "cage",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 1
+  },
+  {
+   "id": "sentinel",
+   "used": 0,
+   "winUsed": 0,
+   "lift": 0,
+   "inDeck": 2
+  }
+ ]
+}
