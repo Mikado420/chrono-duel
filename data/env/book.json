@@ -1,6 +1,6 @@
 {
- "version": 63,
- "at": 1796982493366,
+ "version": 64,
+ "at": 1797070412925,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -25,7 +25,34 @@
     "rewind",
     "collapse",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 125,
+    "cards": [
+     "warden",
+     "warden",
+     "archer",
+     "pendulum",
+     "delayer",
+     "scribe",
+     "e_guard",
+     "e_guard",
+     "heavy",
+     "heavy",
+     "sentinel",
+     "titan",
+     "cage",
+     "cage",
+     "e_slash",
+     "arrow",
+     "rewind",
+     "rewind",
+     "collapse",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1797070764078
+   }
   },
   "prison_control_delayer": {
    "v": 62,
@@ -594,7 +621,7 @@
    }
   },
   "resv_burn_mage~lo": {
-   "v": 70,
+   "v": 102,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -602,7 +629,7 @@
     "warden",
     "e_mage",
     "e_mage",
-    "e_guard",
+    "titan",
     "bolt",
     "bolt",
     "e_eternal",
@@ -616,37 +643,10 @@
     "insight",
     "e_draw",
     "e_draw"
-   ],
-   "trial": {
-    "v": 102,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_mage",
-     "e_mage",
-     "titan",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "e_shot",
-     "e_shot",
-     "arrow",
-     "arrow",
-     "e_reverse",
-     "e_reverse",
-     "insight",
-     "insight",
-     "e_draw",
-     "e_draw"
-    ],
-    "share": 0.5,
-    "since": 1795832102319
-   }
+   ]
   },
   "second_aggro_lancer~lo": {
-   "v": 71,
+   "v": 103,
    "cards": [
     "scout",
     "scout",
@@ -665,37 +665,10 @@
     "haste",
     "bolt",
     "bolt",
-    "arrow",
+    "e_shot",
     "arrow",
     "scribe"
-   ],
-   "trial": {
-    "v": 103,
-    "cards": [
-     "scout",
-     "scout",
-     "archer",
-     "archer",
-     "e_page",
-     "e_page",
-     "gear",
-     "gear",
-     "lancer",
-     "lancer",
-     "e_raider",
-     "e_raider",
-     "breaker",
-     "haste",
-     "haste",
-     "bolt",
-     "bolt",
-     "e_shot",
-     "arrow",
-     "scribe"
-    ],
-    "share": 0.5,
-    "since": 1795832208567
-   }
+   ]
   },
   "second_aggro_pendulum~lo": {
    "v": 89,
@@ -1594,7 +1567,34 @@
     "insight",
     "insight",
     "stop"
-   ]
+   ],
+   "trial": {
+    "v": 124,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "warden",
+     "warden",
+     "x_sentry",
+     "x_sentry",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "x_gust",
+     "x_gust",
+     "arrow",
+     "arrow",
+     "e_pray",
+     "e_pray",
+     "x_oblivion",
+     "rewind",
+     "insight",
+     "insight",
+     "stop"
+    ],
+    "share": 0.5,
+    "since": 1797070559408
+   }
   },
   "raid_tempo_guard": {
    "v": 100,
