@@ -1,6 +1,6 @@
 {
- "version": 64,
- "at": 1797070412925,
+ "version": 65,
+ "at": 1797148944803,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -204,7 +204,34 @@
     "insight",
     "insight",
     "stop"
-   ]
+   ],
+   "trial": {
+    "v": 126,
+    "cards": [
+     "warden",
+     "warden",
+     "e_blade",
+     "e_page",
+     "e_guard",
+     "e_guard",
+     "heavy",
+     "heavy",
+     "x_sentry",
+     "dragon",
+     "titan",
+     "arrow",
+     "arrow",
+     "rewind",
+     "rewind",
+     "e_pray",
+     "e_pray",
+     "insight",
+     "insight",
+     "stop"
+    ],
+    "share": 0.5,
+    "since": 1797149096478
+   }
   },
   "charge_beat_seer~lo": {
    "v": 79,
@@ -696,7 +723,7 @@
    ]
   },
   "second_aggro_sprite~lo": {
-   "v": 72,
+   "v": 104,
    "cards": [
     "scout",
     "scout",
@@ -705,7 +732,7 @@
     "archer",
     "archer",
     "pendulum",
-    "e_blade",
+    "e_page",
     "gear",
     "gear",
     "e_raider",
@@ -718,44 +745,17 @@
     "arrow",
     "e_shot",
     "e_eternal"
-   ],
-   "trial": {
-    "v": 104,
-    "cards": [
-     "scout",
-     "scout",
-     "e_sprite",
-     "e_sprite",
-     "archer",
-     "archer",
-     "pendulum",
-     "e_page",
-     "gear",
-     "gear",
-     "e_raider",
-     "e_raider",
-     "haste",
-     "haste",
-     "bolt",
-     "bolt",
-     "arrow",
-     "arrow",
-     "e_shot",
-     "e_eternal"
-    ],
-    "share": 0.5,
-    "since": 1795913222991
-   }
+   ]
   },
   "shadow_aggro_gear~lo": {
-   "v": 73,
+   "v": 105,
    "cards": [
     "e_sprite",
     "e_sprite",
     "scout",
     "scout",
     "e_tuner",
-    "e_page",
+    "x_seer",
     "ghost",
     "ghost",
     "e_twin",
@@ -770,34 +770,7 @@
     "e_draw",
     "bolt",
     "e_eternal"
-   ],
-   "trial": {
-    "v": 105,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "scout",
-     "scout",
-     "e_tuner",
-     "x_seer",
-     "ghost",
-     "ghost",
-     "e_twin",
-     "e_twin",
-     "scribe",
-     "e_march",
-     "gear",
-     "gear",
-     "haste",
-     "haste",
-     "e_draw",
-     "e_draw",
-     "bolt",
-     "e_eternal"
-    ],
-    "share": 0.5,
-    "since": 1795913360356
-   }
+   ]
   },
   "siege_burn_pray~lo": {
    "v": 74,
@@ -1468,7 +1441,7 @@
    }
   },
   "siege_burn_mirea": {
-   "v": 53,
+   "v": 106,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -1482,7 +1455,7 @@
     "e_shot",
     "e_shot",
     "e_slash",
-    "arrow",
+    "e_bellkeeper",
     "e_pray",
     "rewind",
     "rewind",
@@ -1490,34 +1463,7 @@
     "insight",
     "e_reverse",
     "x_mirea"
-   ],
-   "trial": {
-    "v": 106,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_guard",
-     "e_guard",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "e_shot",
-     "e_shot",
-     "e_slash",
-     "e_bellkeeper",
-     "e_pray",
-     "rewind",
-     "rewind",
-     "insight",
-     "insight",
-     "e_reverse",
-     "x_mirea"
-    ],
-    "share": 0.5,
-    "since": 1795913483984
-   }
+   ]
   },
   "siege_burn_pray": {
    "v": 91,
