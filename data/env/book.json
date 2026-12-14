@@ -1,6 +1,6 @@
 {
- "version": 65,
- "at": 1797148944803,
+ "version": 66,
+ "at": 1797237602744,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -825,11 +825,11 @@
    }
   },
   "sweep_control_dragon~lo": {
-   "v": 75,
+   "v": 107,
    "cards": [
     "warden",
     "warden",
-    "archer",
+    "pendulum",
     "pendulum",
     "scribe",
     "scribe",
@@ -847,34 +847,7 @@
     "rewind",
     "insight",
     "insight"
-   ],
-   "trial": {
-    "v": 107,
-    "cards": [
-     "warden",
-     "warden",
-     "pendulum",
-     "pendulum",
-     "scribe",
-     "scribe",
-     "heavy",
-     "heavy",
-     "e_atra",
-     "dragon",
-     "collapse",
-     "e_storm",
-     "arrow",
-     "arrow",
-     "e_shot",
-     "e_shot",
-     "x_oblivion",
-     "rewind",
-     "insight",
-     "insight"
-    ],
-    "share": 0.5,
-    "since": 1796002709272
-   }
+   ]
   },
   "verna_loop_guard": {
    "v": 36,
@@ -1001,7 +974,34 @@
     "rewind",
     "rewind",
     "dragon"
-   ]
+   ],
+   "trial": {
+    "v": 127,
+    "cards": [
+     "warden",
+     "warden",
+     "x_seer",
+     "x_seer",
+     "x_sentry",
+     "x_sentry",
+     "breaker",
+     "x_mirea",
+     "heavy",
+     "e_atra",
+     "x_oblivion",
+     "x_oblivion",
+     "e_peek",
+     "e_break",
+     "arrow",
+     "arrow",
+     "collapse",
+     "rewind",
+     "rewind",
+     "dragon"
+    ],
+    "share": 0.5,
+    "since": 1797237858234
+   }
   },
   "verna_loop_tuner": {
    "v": 40,
@@ -1155,7 +1155,34 @@
     "insight",
     "e_draw",
     "dragon"
-   ]
+   ],
+   "trial": {
+    "v": 128,
+    "cards": [
+     "archer",
+     "archer",
+     "x_seer",
+     "x_seer",
+     "gear",
+     "gear",
+     "sentinel",
+     "sentinel",
+     "lancer",
+     "lancer",
+     "heavy",
+     "heavy",
+     "e_bellkeeper",
+     "arrow",
+     "bolt",
+     "bolt",
+     "insight",
+     "insight",
+     "e_draw",
+     "dragon"
+    ],
+    "share": 0.5,
+    "since": 1797238356900
+   }
   },
   "prison_control_sentry~lo": {
    "v": 98,
