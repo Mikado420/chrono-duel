@@ -1,6 +1,6 @@
 {
- "version": 66,
- "at": 1797237602744,
+ "version": 67,
+ "at": 1797345887237,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -127,7 +127,34 @@
     "rewind",
     "rewind",
     "x_mirea"
-   ]
+   ],
+   "trial": {
+    "v": 129,
+    "cards": [
+     "warden",
+     "warden",
+     "x_seer",
+     "x_seer",
+     "e_guard",
+     "e_guard",
+     "delayer",
+     "delayer",
+     "e_shot",
+     "x_gust",
+     "e_reverse",
+     "e_reverse",
+     "stop",
+     "bolt",
+     "bolt",
+     "scribe",
+     "insight",
+     "rewind",
+     "rewind",
+     "x_mirea"
+    ],
+    "share": 0.5,
+    "since": 1797346609521
+   }
   },
   "sweep_control_gust~lo": {
    "v": 92,
@@ -773,7 +800,7 @@
    ]
   },
   "siege_burn_pray~lo": {
-   "v": 74,
+   "v": 108,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -794,35 +821,8 @@
     "rewind",
     "stop",
     "e_draw",
-    "insight"
-   ],
-   "trial": {
-    "v": 108,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_guard",
-     "e_guard",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "e_shot",
-     "e_shot",
-     "arrow",
-     "arrow",
-     "e_pray",
-     "e_pray",
-     "x_seer",
-     "rewind",
-     "stop",
-     "e_draw",
-     "e_draw"
-    ],
-    "share": 0.5,
-    "since": 1796115731276
-   }
+    "e_draw"
+   ]
   },
   "sweep_control_dragon~lo": {
    "v": 107,
