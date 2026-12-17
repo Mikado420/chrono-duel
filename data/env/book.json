@@ -1,6 +1,6 @@
 {
- "version": 68,
- "at": 1797469139316,
+ "version": 69,
+ "at": 1797548172485,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -261,7 +261,7 @@
    }
   },
   "charge_beat_seer~lo": {
-   "v": 79,
+   "v": 111,
    "cards": [
     "warden",
     "warden",
@@ -273,7 +273,7 @@
     "e_guard",
     "e_colossus",
     "e_colossus",
-    "arrow",
+    "x_gust",
     "e_slash",
     "e_reverse",
     "e_reverse",
@@ -283,44 +283,17 @@
     "x_mirea",
     "insight",
     "titan"
-   ],
-   "trial": {
-    "v": 111,
-    "cards": [
-     "warden",
-     "warden",
-     "e_blade",
-     "e_blade",
-     "x_seer",
-     "x_seer",
-     "e_guard",
-     "e_guard",
-     "e_colossus",
-     "e_colossus",
-     "x_gust",
-     "e_slash",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "rewind",
-     "rewind",
-     "x_mirea",
-     "insight",
-     "titan"
-    ],
-    "share": 0.5,
-    "since": 1796329523722
-   }
+   ]
   },
   "hunt_beat_oracle~lo": {
-   "v": 80,
+   "v": 112,
    "cards": [
     "x_seer",
     "x_seer",
     "x_sentry",
     "x_sentry",
     "scout",
-    "archer",
+    "pendulum",
     "oracle",
     "gear",
     "gear",
@@ -335,37 +308,10 @@
     "bolt",
     "e_peek",
     "e_peek"
-   ],
-   "trial": {
-    "v": 112,
-    "cards": [
-     "x_seer",
-     "x_seer",
-     "x_sentry",
-     "x_sentry",
-     "scout",
-     "pendulum",
-     "oracle",
-     "gear",
-     "gear",
-     "lancer",
-     "lancer",
-     "breaker",
-     "collapse",
-     "heavy",
-     "arrow",
-     "arrow",
-     "bolt",
-     "bolt",
-     "e_peek",
-     "e_peek"
-    ],
-    "share": 0.5,
-    "since": 1796329694429
-   }
+   ]
   },
   "lancer_beat_ram~lo": {
-   "v": 81,
+   "v": 113,
    "cards": [
     "archer",
     "archer",
@@ -373,7 +319,7 @@
     "x_seer",
     "x_ram",
     "x_ram",
-    "oracle",
+    "e_twin",
     "gear",
     "lancer",
     "lancer",
@@ -387,34 +333,7 @@
     "bolt",
     "insight",
     "insight"
-   ],
-   "trial": {
-    "v": 113,
-    "cards": [
-     "archer",
-     "archer",
-     "x_seer",
-     "x_seer",
-     "x_ram",
-     "x_ram",
-     "e_twin",
-     "gear",
-     "lancer",
-     "lancer",
-     "e_raider",
-     "e_raider",
-     "heavy",
-     "heavy",
-     "e_shot",
-     "arrow",
-     "bolt",
-     "bolt",
-     "insight",
-     "insight"
-    ],
-    "share": 0.5,
-    "since": 1796329943067
-   }
+   ]
   },
   "raid_aggro_arrow~lo": {
    "v": 84,
@@ -543,7 +462,34 @@
     "e_bellkeeper",
     "arrow",
     "rewind"
-   ]
+   ],
+   "trial": {
+    "v": 131,
+    "cards": [
+     "x_seer",
+     "x_seer",
+     "e_page",
+     "e_page",
+     "warden",
+     "warden",
+     "e_raider",
+     "e_raider",
+     "e_reverse",
+     "e_reverse",
+     "stop",
+     "x_decoy",
+     "x_decoy",
+     "insight",
+     "insight",
+     "bolt",
+     "bolt",
+     "e_bellkeeper",
+     "e_slash",
+     "rewind"
+    ],
+    "share": 0.5,
+    "since": 1797548419391
+   }
   },
   "raid_tempo_decoy~lo": {
    "v": 87,
@@ -1002,7 +948,7 @@
    ]
   },
   "charge_beat_heavy~lo": {
-   "v": 78,
+   "v": 110,
    "cards": [
     "warden",
     "warden",
@@ -1020,38 +966,11 @@
     "e_slash",
     "e_pray",
     "e_pray",
-    "dragon",
+    "collapse",
     "rewind",
     "insight",
     "insight"
-   ],
-   "trial": {
-    "v": 110,
-    "cards": [
-     "warden",
-     "warden",
-     "e_blade",
-     "e_blade",
-     "pendulum",
-     "pendulum",
-     "e_guard",
-     "e_guard",
-     "e_colossus",
-     "e_colossus",
-     "heavy",
-     "titan",
-     "e_slash",
-     "e_slash",
-     "e_pray",
-     "e_pray",
-     "collapse",
-     "rewind",
-     "insight",
-     "insight"
-    ],
-    "share": 0.5,
-    "since": 1796329198252
-   }
+   ]
   },
   "lancer_beat_scribe~lo": {
    "v": 82,
