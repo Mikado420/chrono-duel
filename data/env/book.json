@@ -1,6 +1,6 @@
 {
- "version": 69,
- "at": 1797548172485,
+ "version": 70,
+ "at": 1797634647445,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -643,7 +643,34 @@
     "insight",
     "e_draw",
     "e_draw"
-   ]
+   ],
+   "trial": {
+    "v": 132,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "warden",
+     "warden",
+     "e_mage",
+     "e_mage",
+     "titan",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "e_shot",
+     "e_shot",
+     "x_gust",
+     "arrow",
+     "e_reverse",
+     "e_reverse",
+     "insight",
+     "insight",
+     "e_draw",
+     "e_draw"
+    ],
+    "share": 0.5,
+    "since": 1797635677988
+   }
   },
   "second_aggro_lancer~lo": {
    "v": 103,
