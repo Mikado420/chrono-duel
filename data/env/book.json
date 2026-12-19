@@ -1,6 +1,6 @@
 {
- "version": 70,
- "at": 1797634647445,
+ "version": 71,
+ "at": 1797719132038,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -695,7 +695,34 @@
     "e_shot",
     "arrow",
     "scribe"
-   ]
+   ],
+   "trial": {
+    "v": 133,
+    "cards": [
+     "scout",
+     "scout",
+     "ghost",
+     "archer",
+     "e_page",
+     "e_page",
+     "gear",
+     "gear",
+     "lancer",
+     "lancer",
+     "e_raider",
+     "e_raider",
+     "breaker",
+     "haste",
+     "haste",
+     "bolt",
+     "bolt",
+     "e_shot",
+     "arrow",
+     "scribe"
+    ],
+    "share": 0.5,
+    "since": 1797719293975
+   }
   },
   "second_aggro_pendulum~lo": {
    "v": 89,
@@ -745,7 +772,34 @@
     "arrow",
     "e_shot",
     "e_eternal"
-   ]
+   ],
+   "trial": {
+    "v": 134,
+    "cards": [
+     "scout",
+     "scout",
+     "e_sprite",
+     "e_sprite",
+     "ghost",
+     "archer",
+     "pendulum",
+     "e_page",
+     "gear",
+     "gear",
+     "e_raider",
+     "e_raider",
+     "haste",
+     "haste",
+     "bolt",
+     "bolt",
+     "arrow",
+     "arrow",
+     "e_shot",
+     "e_eternal"
+    ],
+    "share": 0.5,
+    "since": 1797719537522
+   }
   },
   "shadow_aggro_gear~lo": {
    "v": 105,
@@ -770,7 +824,34 @@
     "e_draw",
     "bolt",
     "e_eternal"
-   ]
+   ],
+   "trial": {
+    "v": 135,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "scout",
+     "scout",
+     "e_tuner",
+     "x_seer",
+     "e_page",
+     "ghost",
+     "e_twin",
+     "e_twin",
+     "scribe",
+     "e_march",
+     "gear",
+     "gear",
+     "haste",
+     "haste",
+     "e_draw",
+     "e_draw",
+     "bolt",
+     "e_eternal"
+    ],
+    "share": 0.5,
+    "since": 1797719672290
+   }
   },
   "siege_burn_pray~lo": {
    "v": 108,
@@ -1000,7 +1081,7 @@
    ]
   },
   "lancer_beat_scribe~lo": {
-   "v": 82,
+   "v": 114,
    "cards": [
     "scout",
     "scout",
@@ -1017,39 +1098,12 @@
     "heavy",
     "heavy",
     "dragon",
-    "x_gust",
+    "cage",
     "arrow",
     "bolt",
     "collapse",
     "insight"
-   ],
-   "trial": {
-    "v": 114,
-    "cards": [
-     "scout",
-     "scout",
-     "archer",
-     "archer",
-     "x_ram",
-     "gear",
-     "gear",
-     "scribe",
-     "scribe",
-     "lancer",
-     "lancer",
-     "delayer",
-     "heavy",
-     "heavy",
-     "dragon",
-     "cage",
-     "arrow",
-     "bolt",
-     "collapse",
-     "insight"
-    ],
-    "share": 0.5,
-    "since": 1796435951235
-   }
+   ]
   },
   "lancer_beat_sentinel~lo": {
    "v": 96,
@@ -1129,13 +1183,13 @@
    ]
   },
   "raid_aggro_arrow": {
-   "v": 83,
+   "v": 115,
    "cards": [
     "x_seer",
     "scout",
     "e_page",
     "e_page",
-    "archer",
+    "x_seer",
     "archer",
     "e_blade",
     "e_blade",
@@ -1151,34 +1205,7 @@
     "bolt",
     "bolt",
     "arrow"
-   ],
-   "trial": {
-    "v": 115,
-    "cards": [
-     "x_seer",
-     "scout",
-     "e_page",
-     "e_page",
-     "x_seer",
-     "archer",
-     "e_blade",
-     "e_blade",
-     "e_colossus",
-     "gear",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "haste",
-     "haste",
-     "bolt",
-     "bolt",
-     "arrow"
-    ],
-    "share": 0.5,
-    "since": 1796436354479
-   }
+   ]
   },
   "raid_aggro_break~lo": {
    "v": 85,
