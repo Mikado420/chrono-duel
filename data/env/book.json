@@ -1,6 +1,6 @@
 {
- "version": 71,
- "at": 1797719132038,
+ "version": 72,
+ "at": 1797806286090,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -336,12 +336,12 @@
    ]
   },
   "raid_aggro_arrow~lo": {
-   "v": 84,
+   "v": 116,
    "cards": [
     "e_tuner",
     "scout",
     "e_sprite",
-    "e_page",
+    "scout",
     "archer",
     "archer",
     "e_blade",
@@ -358,34 +358,7 @@
     "bolt",
     "bolt",
     "arrow"
-   ],
-   "trial": {
-    "v": 116,
-    "cards": [
-     "e_tuner",
-     "scout",
-     "e_sprite",
-     "scout",
-     "archer",
-     "archer",
-     "e_blade",
-     "e_blade",
-     "gear",
-     "gear",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "haste",
-     "haste",
-     "bolt",
-     "bolt",
-     "arrow"
-    ],
-    "share": 0.5,
-    "since": 1796519440157
-   }
+   ]
   },
   "raid_aggro_ram~lo": {
    "v": 86,
@@ -747,7 +720,34 @@
     "bolt",
     "e_shot",
     "x_gust"
-   ]
+   ],
+   "trial": {
+    "v": 136,
+    "cards": [
+     "scout",
+     "scout",
+     "archer",
+     "archer",
+     "e_page",
+     "e_page",
+     "pendulum",
+     "pendulum",
+     "ghost",
+     "ghost",
+     "gear",
+     "gear",
+     "lancer",
+     "lancer",
+     "haste",
+     "haste",
+     "bolt",
+     "bolt",
+     "x_gust",
+     "x_gust"
+    ],
+    "share": 0.5,
+    "since": 1797806435772
+   }
   },
   "second_aggro_sprite~lo": {
    "v": 104,
@@ -876,7 +876,34 @@
     "stop",
     "e_draw",
     "e_draw"
-   ]
+   ],
+   "trial": {
+    "v": 137,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "warden",
+     "warden",
+     "e_guard",
+     "e_guard",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "e_shot",
+     "e_shot",
+     "arrow",
+     "arrow",
+     "e_pray",
+     "e_pray",
+     "x_seer",
+     "insight",
+     "stop",
+     "e_draw",
+     "e_draw"
+    ],
+    "share": 0.5,
+    "since": 1797807012842
+   }
   },
   "sweep_control_dragon~lo": {
    "v": 107,
@@ -1208,9 +1235,9 @@
    ]
   },
   "raid_aggro_break~lo": {
-   "v": 85,
+   "v": 117,
    "cards": [
-    "e_sprite",
+    "ghost",
     "scout",
     "e_sprite",
     "e_page",
@@ -1230,34 +1257,7 @@
     "haste",
     "bolt",
     "bolt"
-   ],
-   "trial": {
-    "v": 117,
-    "cards": [
-     "ghost",
-     "scout",
-     "e_sprite",
-     "e_page",
-     "archer",
-     "archer",
-     "e_blade",
-     "e_blade",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "e_break",
-     "e_break",
-     "e_peek",
-     "e_peek",
-     "haste",
-     "haste",
-     "bolt",
-     "bolt"
-    ],
-    "share": 0.5,
-    "since": 1796519599628
-   }
+   ]
   },
   "raid_tempo_haste": {
    "v": 99,
