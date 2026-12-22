@@ -1,6 +1,6 @@
 {
- "version": 72,
- "at": 1797806286090,
+ "version": 73,
+ "at": 1797903735257,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -361,7 +361,7 @@
    ]
   },
   "raid_aggro_ram~lo": {
-   "v": 86,
+   "v": 118,
    "cards": [
     "scout",
     "scout",
@@ -377,40 +377,13 @@
     "e_raider",
     "e_reverse",
     "e_reverse",
-    "haste",
+    "e_march",
     "haste",
     "bolt",
     "bolt",
     "e_slash",
     "arrow"
-   ],
-   "trial": {
-    "v": 118,
-    "cards": [
-     "scout",
-     "scout",
-     "e_page",
-     "e_page",
-     "ghost",
-     "archer",
-     "x_ram",
-     "x_ram",
-     "gear",
-     "gear",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "e_march",
-     "haste",
-     "bolt",
-     "bolt",
-     "e_slash",
-     "arrow"
-    ],
-    "share": 0.5,
-    "since": 1796606663802
-   }
+   ]
   },
   "raid_tempo_decoy": {
    "v": 67,
@@ -465,7 +438,7 @@
    }
   },
   "raid_tempo_decoy~lo": {
-   "v": 87,
+   "v": 119,
    "cards": [
     "x_seer",
     "x_seer",
@@ -480,41 +453,14 @@
     "stop",
     "x_decoy",
     "x_decoy",
-    "insight",
+    "e_draw",
     "insight",
     "bolt",
     "bolt",
     "e_slash",
     "e_shot",
     "rewind"
-   ],
-   "trial": {
-    "v": 119,
-    "cards": [
-     "x_seer",
-     "x_seer",
-     "e_tuner",
-     "e_page",
-     "warden",
-     "warden",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "x_decoy",
-     "x_decoy",
-     "e_draw",
-     "insight",
-     "bolt",
-     "bolt",
-     "e_slash",
-     "e_shot",
-     "rewind"
-    ],
-    "share": 0.5,
-    "since": 1796607202475
-   }
+   ]
   },
   "raid_tempo_raider_guard": {
    "v": 27,
@@ -928,7 +874,34 @@
     "rewind",
     "insight",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 138,
+    "cards": [
+     "warden",
+     "warden",
+     "ghost",
+     "pendulum",
+     "scribe",
+     "scribe",
+     "heavy",
+     "heavy",
+     "e_atra",
+     "dragon",
+     "collapse",
+     "e_storm",
+     "arrow",
+     "arrow",
+     "e_shot",
+     "e_shot",
+     "x_oblivion",
+     "rewind",
+     "insight",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1797904408405
+   }
   },
   "verna_loop_guard": {
    "v": 36,
