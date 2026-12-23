@@ -1,6 +1,6 @@
 {
- "version": 73,
- "at": 1797903735257,
+ "version": 74,
+ "at": 1797983685558,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -488,7 +488,7 @@
    ]
   },
   "reso_combo_storm~lo": {
-   "v": 68,
+   "v": 120,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -499,7 +499,7 @@
     "e_bellkeeper",
     "e_bellkeeper",
     "e_mage",
-    "e_peek",
+    "breaker",
     "e_peek",
     "e_draw",
     "e_draw",
@@ -510,34 +510,7 @@
     "e_storm",
     "e_eternal",
     "e_verna"
-   ],
-   "trial": {
-    "v": 120,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "e_march",
-     "e_tuner",
-     "e_twin",
-     "e_twin",
-     "e_bellkeeper",
-     "e_bellkeeper",
-     "e_mage",
-     "breaker",
-     "e_peek",
-     "e_draw",
-     "e_draw",
-     "e_pray",
-     "e_pray",
-     "e_shot",
-     "e_shot",
-     "e_storm",
-     "e_eternal",
-     "e_verna"
-    ],
-    "share": 0.5,
-    "since": 1796712195259
-   }
+   ]
   },
   "resv_burn_mage~lo": {
    "v": 102,
@@ -976,7 +949,34 @@
     "bolt",
     "e_eternal",
     "e_verna"
-   ]
+   ],
+   "trial": {
+    "v": 139,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "e_tuner",
+     "e_tuner",
+     "e_mage",
+     "e_mage",
+     "e_peek",
+     "e_peek",
+     "e_draw",
+     "e_draw",
+     "e_pray",
+     "e_pray",
+     "ghost",
+     "e_reverse",
+     "x_oblivion",
+     "insight",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "e_verna"
+    ],
+    "share": 0.5,
+    "since": 1797984878698
+   }
   },
   "break_control_oblivion~lo": {
    "v": 39,
