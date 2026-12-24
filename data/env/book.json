@@ -1,6 +1,6 @@
 {
- "version": 74,
- "at": 1797983685558,
+ "version": 75,
+ "at": 1798069694168,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -1310,7 +1310,7 @@
    ]
   },
   "resv_burn_decoy~lo": {
-   "v": 88,
+   "v": 121,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -1328,41 +1328,14 @@
     "stop",
     "e_slash",
     "arrow",
-    "e_draw",
+    "scribe",
     "insight",
     "e_pray",
     "e_pray"
-   ],
-   "trial": {
-    "v": 121,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_guard",
-     "e_guard",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "x_decoy",
-     "x_decoy",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "e_slash",
-     "arrow",
-     "scribe",
-     "insight",
-     "e_pray",
-     "e_pray"
-    ],
-    "share": 0.5,
-    "since": 1796789727155
-   }
+   ]
   },
   "shadow_aggro_mage~lo": {
-   "v": 90,
+   "v": 122,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -1374,7 +1347,7 @@
     "ghost",
     "e_twin",
     "e_twin",
-    "e_march",
+    "scribe",
     "e_march",
     "e_mage",
     "e_mage",
@@ -1384,34 +1357,7 @@
     "e_reverse",
     "e_eternal",
     "bolt"
-   ],
-   "trial": {
-    "v": 122,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "archer",
-     "scout",
-     "e_page",
-     "e_page",
-     "stop",
-     "ghost",
-     "e_twin",
-     "e_twin",
-     "scribe",
-     "e_march",
-     "e_mage",
-     "e_mage",
-     "haste",
-     "haste",
-     "e_reverse",
-     "e_reverse",
-     "e_eternal",
-     "bolt"
-    ],
-    "share": 0.5,
-    "since": 1796790054002
-   }
+   ]
   },
   "siege_burn_mirea": {
    "v": 106,
