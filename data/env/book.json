@@ -1,6 +1,6 @@
 {
- "version": 75,
- "at": 1798069694168,
+ "version": 76,
+ "at": 1798155561598,
  "decks": {
   "titan_control_cage~lo": {
    "v": 94,
@@ -308,7 +308,34 @@
     "bolt",
     "e_peek",
     "e_peek"
-   ]
+   ],
+   "trial": {
+    "v": 141,
+    "cards": [
+     "x_seer",
+     "x_seer",
+     "x_sentry",
+     "x_sentry",
+     "scout",
+     "pendulum",
+     "oracle",
+     "gear",
+     "gear",
+     "lancer",
+     "lancer",
+     "breaker",
+     "collapse",
+     "dragon",
+     "arrow",
+     "arrow",
+     "bolt",
+     "bolt",
+     "e_peek",
+     "e_peek"
+    ],
+    "share": 0.5,
+    "since": 1798156740344
+   }
   },
   "lancer_beat_ram~lo": {
    "v": 113,
@@ -1078,7 +1105,34 @@
     "rewind",
     "insight",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 140,
+    "cards": [
+     "warden",
+     "warden",
+     "e_blade",
+     "e_blade",
+     "pendulum",
+     "pendulum",
+     "e_guard",
+     "e_guard",
+     "e_colossus",
+     "e_colossus",
+     "heavy",
+     "titan",
+     "e_slash",
+     "e_slash",
+     "e_pray",
+     "e_pray",
+     "collapse",
+     "x_mirea",
+     "insight",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1798156136011
+   }
   },
   "lancer_beat_scribe~lo": {
    "v": 114,
