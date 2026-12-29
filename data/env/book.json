@@ -1,6 +1,6 @@
 {
- "version": 79,
- "at": 1798412677274,
+ "version": 80,
+ "at": 1798511558280,
  "decks": {
   "titan_control_cage~lo": {
    "v": 125,
@@ -1006,7 +1006,7 @@
    }
   },
   "break_control_oblivion~lo": {
-   "v": 39,
+   "v": 127,
    "cards": [
     "warden",
     "warden",
@@ -1015,7 +1015,7 @@
     "x_sentry",
     "x_sentry",
     "breaker",
-    "heavy",
+    "x_mirea",
     "heavy",
     "e_atra",
     "x_oblivion",
@@ -1028,34 +1028,7 @@
     "rewind",
     "rewind",
     "dragon"
-   ],
-   "trial": {
-    "v": 127,
-    "cards": [
-     "warden",
-     "warden",
-     "x_seer",
-     "x_seer",
-     "x_sentry",
-     "x_sentry",
-     "breaker",
-     "x_mirea",
-     "heavy",
-     "e_atra",
-     "x_oblivion",
-     "x_oblivion",
-     "e_peek",
-     "e_break",
-     "arrow",
-     "arrow",
-     "collapse",
-     "rewind",
-     "rewind",
-     "dragon"
-    ],
-    "share": 0.5,
-    "since": 1797237858234
-   }
+   ]
   },
   "verna_loop_tuner": {
    "v": 40,
@@ -1187,11 +1160,11 @@
    }
   },
   "lancer_beat_sentinel~lo": {
-   "v": 96,
+   "v": 128,
    "cards": [
     "archer",
     "archer",
-    "pendulum",
+    "x_seer",
     "x_seer",
     "gear",
     "gear",
@@ -1209,34 +1182,7 @@
     "insight",
     "e_draw",
     "dragon"
-   ],
-   "trial": {
-    "v": 128,
-    "cards": [
-     "archer",
-     "archer",
-     "x_seer",
-     "x_seer",
-     "gear",
-     "gear",
-     "sentinel",
-     "sentinel",
-     "lancer",
-     "lancer",
-     "heavy",
-     "heavy",
-     "e_bellkeeper",
-     "arrow",
-     "bolt",
-     "bolt",
-     "insight",
-     "insight",
-     "e_draw",
-     "dragon"
-    ],
-    "share": 0.5,
-    "since": 1797238356900
-   }
+   ]
   },
   "prison_control_sentry~lo": {
    "v": 98,
