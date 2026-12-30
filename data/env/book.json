@@ -1,6 +1,6 @@
 {
- "version": 80,
- "at": 1798511558280,
+ "version": 81,
+ "at": 1798592016319,
  "decks": {
   "titan_control_cage~lo": {
    "v": 125,
@@ -105,7 +105,7 @@
    }
   },
   "prison_control_mirea": {
-   "v": 63,
+   "v": 129,
    "cards": [
     "warden",
     "warden",
@@ -122,39 +122,12 @@
     "stop",
     "bolt",
     "bolt",
-    "insight",
+    "scribe",
     "insight",
     "rewind",
     "rewind",
     "x_mirea"
-   ],
-   "trial": {
-    "v": 129,
-    "cards": [
-     "warden",
-     "warden",
-     "x_seer",
-     "x_seer",
-     "e_guard",
-     "e_guard",
-     "delayer",
-     "delayer",
-     "e_shot",
-     "x_gust",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "bolt",
-     "bolt",
-     "scribe",
-     "insight",
-     "rewind",
-     "rewind",
-     "x_mirea"
-    ],
-    "share": 0.5,
-    "since": 1797346609521
-   }
+   ]
   },
   "sweep_control_gust~lo": {
    "v": 123,
@@ -537,7 +510,34 @@
     "e_storm",
     "e_eternal",
     "e_verna"
-   ]
+   ],
+   "trial": {
+    "v": 148,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "breaker",
+     "e_tuner",
+     "e_twin",
+     "e_twin",
+     "e_bellkeeper",
+     "e_bellkeeper",
+     "e_mage",
+     "breaker",
+     "e_peek",
+     "e_draw",
+     "e_draw",
+     "e_pray",
+     "e_pray",
+     "e_shot",
+     "e_shot",
+     "e_storm",
+     "e_eternal",
+     "e_verna"
+    ],
+    "share": 0.5,
+    "since": 1798592591151
+   }
   },
   "resv_burn_mage~lo": {
    "v": 102,
