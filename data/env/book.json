@@ -1,6 +1,6 @@
 {
- "version": 81,
- "at": 1798677194973,
+ "version": 82,
+ "at": 1798764686932,
  "decks": {
   "titan_control_cage~lo": {
    "v": 125,
@@ -386,7 +386,7 @@
    }
   },
   "raid_tempo_decoy": {
-   "v": 67,
+   "v": 131,
    "cards": [
     "x_seer",
     "x_seer",
@@ -406,36 +406,9 @@
     "bolt",
     "bolt",
     "e_bellkeeper",
-    "arrow",
+    "e_slash",
     "rewind"
-   ],
-   "trial": {
-    "v": 131,
-    "cards": [
-     "x_seer",
-     "x_seer",
-     "e_page",
-     "e_page",
-     "warden",
-     "warden",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "x_decoy",
-     "x_decoy",
-     "insight",
-     "insight",
-     "bolt",
-     "bolt",
-     "e_bellkeeper",
-     "e_slash",
-     "rewind"
-    ],
-    "share": 0.5,
-    "since": 1797548419391
-   }
+   ]
   },
   "raid_tempo_decoy~lo": {
    "v": 119,
@@ -1314,13 +1287,13 @@
    }
   },
   "raid_tempo_haste": {
-   "v": 99,
+   "v": 130,
    "cards": [
     "x_seer",
     "x_seer",
     "e_page",
     "e_page",
-    "x_sentry",
+    "e_peek",
     "e_raider",
     "e_raider",
     "e_reverse",
@@ -1336,34 +1309,7 @@
     "bolt",
     "e_bellkeeper",
     "arrow"
-   ],
-   "trial": {
-    "v": 130,
-    "cards": [
-     "x_seer",
-     "x_seer",
-     "e_page",
-     "e_page",
-     "e_peek",
-     "e_raider",
-     "e_raider",
-     "e_reverse",
-     "e_reverse",
-     "stop",
-     "haste",
-     "haste",
-     "scribe",
-     "insight",
-     "rewind",
-     "rewind",
-     "bolt",
-     "bolt",
-     "e_bellkeeper",
-     "arrow"
-    ],
-    "share": 0.5,
-    "since": 1797469849356
-   }
+   ]
   },
   "reso_combo_reverse~lo": {
    "v": 101,
@@ -1513,7 +1459,34 @@
     "insight",
     "insight",
     "stop"
-   ]
+   ],
+   "trial": {
+    "v": 149,
+    "cards": [
+     "e_sprite",
+     "e_sprite",
+     "warden",
+     "warden",
+     "x_sentry",
+     "x_sentry",
+     "bolt",
+     "bolt",
+     "e_eternal",
+     "x_gust",
+     "x_gust",
+     "arrow",
+     "arrow",
+     "e_pray",
+     "e_pray",
+     "x_oblivion",
+     "rewind",
+     "x_seer",
+     "insight",
+     "stop"
+    ],
+    "share": 0.5,
+    "since": 1798765632204
+   }
   },
   "raid_tempo_guard": {
    "v": 100,
