@@ -1,6 +1,6 @@
 {
- "version": 82,
- "at": 1798764686932,
+ "version": 83,
+ "at": 1798851092551,
  "decks": {
   "titan_control_cage~lo": {
    "v": 125,
@@ -152,7 +152,34 @@
     "rewind",
     "e_draw",
     "insight"
-   ]
+   ],
+   "trial": {
+    "v": 150,
+    "cards": [
+     "warden",
+     "warden",
+     "x_sentry",
+     "x_sentry",
+     "e_guard",
+     "e_guard",
+     "heavy",
+     "heavy",
+     "e_atra",
+     "x_gust",
+     "x_gust",
+     "collapse",
+     "e_storm",
+     "arrow",
+     "arrow",
+     "e_shot",
+     "delayer",
+     "rewind",
+     "insight",
+     "insight"
+    ],
+    "share": 0.5,
+    "since": 1798851437893
+   }
   },
   "titan_control_dragon~lo": {
    "v": 126,
@@ -177,7 +204,34 @@
     "insight",
     "insight",
     "stop"
-   ]
+   ],
+   "trial": {
+    "v": 151,
+    "cards": [
+     "warden",
+     "warden",
+     "e_blade",
+     "ghost",
+     "e_guard",
+     "e_guard",
+     "heavy",
+     "heavy",
+     "x_sentry",
+     "dragon",
+     "titan",
+     "arrow",
+     "arrow",
+     "rewind",
+     "rewind",
+     "e_pray",
+     "e_pray",
+     "insight",
+     "insight",
+     "stop"
+    ],
+    "share": 0.5,
+    "since": 1798851956037
+   }
   },
   "charge_beat_seer~lo": {
    "v": 111,
@@ -513,7 +567,7 @@
    }
   },
   "resv_burn_mage~lo": {
-   "v": 102,
+   "v": 132,
    "cards": [
     "e_sprite",
     "e_sprite",
@@ -527,7 +581,7 @@
     "e_eternal",
     "e_shot",
     "e_shot",
-    "arrow",
+    "x_gust",
     "arrow",
     "e_reverse",
     "e_reverse",
@@ -535,34 +589,7 @@
     "insight",
     "e_draw",
     "e_draw"
-   ],
-   "trial": {
-    "v": 132,
-    "cards": [
-     "e_sprite",
-     "e_sprite",
-     "warden",
-     "warden",
-     "e_mage",
-     "e_mage",
-     "titan",
-     "bolt",
-     "bolt",
-     "e_eternal",
-     "e_shot",
-     "e_shot",
-     "x_gust",
-     "arrow",
-     "e_reverse",
-     "e_reverse",
-     "insight",
-     "insight",
-     "e_draw",
-     "e_draw"
-    ],
-    "share": 0.5,
-    "since": 1797635677988
-   }
+   ]
   },
   "second_aggro_lancer~lo": {
    "v": 103,
